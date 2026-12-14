@@ -1,2 +1,0 @@
-# Panchangam
-Panchangam Data
