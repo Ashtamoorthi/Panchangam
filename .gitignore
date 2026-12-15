@@ -1,0 +1,58 @@
+# ==============================================================================
+# Panchangam / Dinadarshika GitHub Repo (.gitignore)
+# Allows: manifest.json, *.dat, *.impdata, notice images, *.html (Privacy Policy), README.md
+# Blocks: SQLite DBs, backups, Windows clutter, B4A/B4J build & secret signing files
+# ==============================================================================
+
+# --- 1. Private Databases & SQLite WAL/SHM/Journal files ---
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqbpro
+Channels_UpdateBaseline.db
+
+# --- 2. Backups, Archives & Temp Files ---
+*.bak
+*.bkp
+*.tmp
+*.temp
+*.log
+*.zip
+*.rar
+*.7z
+~$*
+*.swp
+*.swo
+
+# --- 3. Signing Keys, Passwords & Secrets (NEVER upload!) ---
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+*.env
+*secret*
+*password*
+
+# --- 4. B4A / B4J Source & Build Outputs (Keep data repo clean) ---
+Objects/
+AutoBackups/
+*.meta
+*.apk
+*.aab
+*.jar
+*.exe
+
+# --- 5. OS / Windows / Editor Clutter ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.vscode/
+.idea/
